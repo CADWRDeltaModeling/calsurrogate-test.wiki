@@ -1,5 +1,5 @@
 # CalSIM Example Using calsurrogate
-This repo contains a CalSIM study that has been modified to use the calsurrogate libarary and a TensorFlow ANN for Emmaton.
+This repo contains a draft CalSIM study that has been modified to use the [calsurrogate](https://github.com/water-e/calsurrogate) libarary and a TensorFlow ANN for Emmaton. This is for surrogate work -- no fitness for a study or any other purpose is implied.
 
 # What you need
 In order to use this example you need the following:

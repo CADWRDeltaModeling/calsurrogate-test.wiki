@@ -1,6 +1,10 @@
 # CalSIM Example Using calsurrogate
 This repo contains a draft CalSIM study that has been modified to use the [calsurrogate](https://github.com/water-e/calsurrogate) libarary and a TensorFlow ANN for Emmaton. This is for surrogate work -- no fitness for a study or any other purpose is implied.
 
+# Limitations
+1. This isn't a real CalSIM study.
+2. Please use the Issues tab on the [GitHub repo](https://github.com/water-e/calsim3-dcr) or that of the [calsurrogate](https://github.com/water-e/calsurrogate) libarary. We'll be looking at both, though obviously if an issue has to do with WRESL it belongs here. 
+
 # What you need
 In order to use this example you need the following:
 * A recent version of the WRIMS GUI that has been modified. At this time, the version is an amalgam of a 2023-10-28 compile plus a modification to one of the jar files ... which is to say it is pretty far from being an open source product or even version controlled. So right now this is for collaborators.

@@ -9,7 +9,7 @@ In order to use this example you need the following:
 
 # Use cases
 ## Using the example as-is
-For users with some CalSIM experience the example should run as-provided. 
+For users with some CalSIM experience the example should run as-provided. You would not download the calsurrogate library, but you would need the updated GUI and calsim3-dcr example from thie repo
 ## Recompiling calsurrogate
 If you recompile calsurrogate (don't include the jni directory) you need to put the jar file in the /lib directory of the wrims gui. This limits the "plugin" feel and we will fix that at some point. 
 ## Recompiling the plugin code
